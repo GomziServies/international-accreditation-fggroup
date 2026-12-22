@@ -45,7 +45,7 @@ const Contact = () => {
               <i className="bi bi-telephone flex-shrink-0"></i>
               <div>
                 <h3>Call Us</h3>
-                <p>+91 63540 51487</p>
+                <p>+91 88668 42520</p>
               </div>
             </div>
 

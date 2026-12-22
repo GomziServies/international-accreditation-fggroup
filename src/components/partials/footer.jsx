@@ -37,7 +37,7 @@ const Footer = () => (
                 <div className="col-12 col-lg-3 col-md-12 col-sm-12 footer-contact text-md-start">
                     <h4>Contact Us</h4>
                     <p>2, Gomzi, Abhushan Bungalows, Near Sumul dairy road, Katargam, Surat-395004</p>
-                    <p className="mt-4"><strong>Phone:</strong> <span>+91 63540 51487</span></p>
+                    <p className="mt-4"><strong>Phone:</strong> <span>+91 88668 42520</span></p>
                     <p><strong>Email:</strong> <span>fitnesswithgomzi@gmail.com</span></p>
                 </div>
 
