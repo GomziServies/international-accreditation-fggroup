@@ -24,7 +24,7 @@ const ServiceDetails = () => {
             id: 2,
             title: "CALL US",
             description: "Call",
-            highlight: "+91 63540 51487",
+            highlight: "+91 88668 42520",
             icon: <FaPhone size={32} color="#246696ff" />,
             img: "/assets/img/service-img/call_img.jpg",
             delay: '200',
